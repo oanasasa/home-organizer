@@ -36,3 +36,6 @@ next-env.d.ts
 
 #database
 dev.db*
+# env files (never commit real values)
+.env
+**/.env
